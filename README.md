@@ -223,11 +223,7 @@ results/           Screen outputs (git-ignored, regenerated per run)
 
 ## Status
 
-v1. Live keyless paths (listings, quotes, Fear & Greed, global
-metrics) are verified against the real API. The keyed OHLCV path is
-code-complete but **not yet tested live** — it needs the Startup key,
-which arrives with the hackathon registration. The demo mode and the
-BTC cross-check above verify the signal engine end to end.
+v1. Verified live against the real API with the Startup key. The keyed OHLCV path ran a full 20-coin screen on the settled 2026-11-18 close (see results/screen_2026-11-19.md): top-ranked NEAR $3.42, XMR $501.68, UNI $5.18 and ZEC $940.60, each trend 4/9 and mean-reversion 3/3, with BTC at $63,631, trend 1/9 and mean-reversion 3/3. The demo mode and the BTC cross-check above verify the signal engine end to end.
 
 ## Disclaimer
 
